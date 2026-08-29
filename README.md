@@ -50,6 +50,11 @@ https://www.video-comparer.com
 Duplicate Video Search helps you locate and remove duplicate videos. Using rare video fingerprinting technology, DVS can locate copies regardless of aspect, format, quality or scale.
 https://duplicatevideosearch.com/contact/
 
+## FolderManifest (Paid Closed Source Software / Windows, macOS, Linux) $39
+FolderManifest is a local-first folder toolkit that includes a duplicate finder by content hash (SHA-256) even when names differ, with extras to reversible Recovery Bin instead of permanent deletion. Also does folder compare, folder monitoring, checksum calculation, and Safe Archive (copy folders to local/S3/Google Drive with SHA-256 manifests that prove what arrived). Free browser-based compare/duplicates tools at the site.
+
+https://www.foldermanifest.com
+
 ## ndvr
 Near Duplicate Video Retrieval
 2nd Rank for the Neural Search Hackathon
