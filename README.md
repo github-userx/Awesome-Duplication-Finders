@@ -65,4 +65,7 @@ SimilarImages is a rather old tool I started developing a long time ago. While i
 
 https://tn123.org/simimages/
 
+## DiskSweep
+Windows app that finds duplicate files by content (SHA-256) and the largest files on a disk, shows the reclaimable space, and deletes copies to the Recycle Bin. One portable exe, no install, no admin rights. Free with a paid Pro unlock.
 
+ https://github.com/gostmkr24/disksweep
