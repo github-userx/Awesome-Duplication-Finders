@@ -39,6 +39,11 @@ Video simili duplicate cleaner is a program that can find duplicate or simply si
 
 https://theophanemayaud.github.io/video-simili-duplicate-cleaner/
 
+## TidyByte
+TidyByte finds duplicate photos and files on iPhone and Mac using hashing and similarity matching; deletions go to Trash with restore.
+
+https://github.com/YORDINDIA/tidybyte
+
 # Worth mentioning
 
 ## video-comparer (Paid Closed Source Software/Windows) 20€, 30€, 100€   [really good reviews on VideoHelp.net & Reddit]
